@@ -1,0 +1,15 @@
+apiVersion: v1
+entries:
+  todo-app:
+  - apiVersion: v2
+    appVersion: 1.0.5
+    created: "2026-03-23T13:21:31.056109119+05:30"
+    description: A web-based To-Do app to help you remember the things you need to
+      do!
+    digest: 425f410140304bd002f0b5ea40b3b40e8a06f91175f082c82d33a8e2ca10cfaa
+    name: todo-app
+    type: application
+    urls:
+    - todo-app-1.1.4.tgz
+    version: 1.1.4
+generated: "2026-03-23T13:21:31.055389046+05:30"
